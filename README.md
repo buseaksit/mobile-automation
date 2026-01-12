@@ -412,4 +412,10 @@ Before considering framework ready:
 | IMPLEMENTATION_SUMMARY.md | What was built | 5 min | Overview of framework |
 | This File | Documentation index | 10 min | Finding information |
 
+---
 
+## 👩‍💻 Author
+
+Buse Aksit  
+Software Development Engineer in Test (SDET)  
+🔗 GitHub: https://github.com/buseaksit
